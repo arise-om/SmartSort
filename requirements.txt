@@ -1,0 +1,11 @@
+# SmartSort — Python Dependencies
+# ================================
+# Version 1 uses ONLY the Python Standard Library.
+# No third-party packages are required.
+#
+# Python version: 3.12+
+#
+# Future versions will add dependencies here:
+#   watchdog>=3.0      — V3: real-time folder monitoring
+#   PySide6>=6.6       — V4: desktop GUI
+#   rich>=13.0         — optional: prettier terminal output
